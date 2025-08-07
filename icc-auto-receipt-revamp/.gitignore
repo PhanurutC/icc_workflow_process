@@ -1,0 +1,26 @@
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+
+# Ignore IDE files (e.g., VS Code)
+.vscode/
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*.log files/
+
+# Ignore log files directory and all contents
+log files/
+**/log files/**
+*.csv
+*.txt
+
+# Ignore sensitive credentials
+credentials.json
+client_secrets.json 
+token.json
+sheets.googleapis.com-python.json
